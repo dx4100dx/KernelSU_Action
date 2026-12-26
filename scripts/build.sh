@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+export CLANG_TRIPLE=aarch64-linux-gnu-
 # Prepare the defconfig, verify effective Kconfig, and compile the kernel.
 
 set -euo pipefail
