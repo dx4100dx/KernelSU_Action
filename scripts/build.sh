@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-export CLANG_TRIPLE=aarch64-linux-gnu-
-export LLVM_IAS=0
+export PATH="$PWD/kernel_workspace/gcc-64/bin:$PATH"
+export CLANG_TRIPLE=aarch64-linux-android-
 # Prepare the defconfig, verify effective Kconfig, and compile the kernel.
 
 set -euo pipefail
