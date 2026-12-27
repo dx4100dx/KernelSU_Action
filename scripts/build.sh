@@ -252,7 +252,7 @@ for tok in shlex.split(sys.argv[1]):
 
 	  [ -n "${GCC_64:-}" ] && MAKE_ARGS+=("$GCC_64")
   [ -n "${GCC_32:-}" ] && MAKE_ARGS+=("$GCC_32")
-  [ -n "${GCC_64:-}" ] && MAKE_ARGS+=("CLANG_TRIPLE=${GCC_64#CROSS_COMPILE=}")
+  [ -n "${GCC_64:-}" ] && MAKE_ARGS+=("CLANG_TRIPLE=aarch64-linux-gnu-")
 
 
 	if is_true "${USE_LLVM:-false}"; then
